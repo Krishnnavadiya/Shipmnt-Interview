@@ -1,7 +1,7 @@
 const mongoose = require('mongoose');
 require('dotenv').config();
 
-const DATABASE_URL = process.env.DATABASE_URL || 'mongodb://localhost:27017/shipmnt';
+const DATABASE_URL = 'mongodb://localhost:27017/shipmnt';
 
 const connectDB = async () => {
   try {

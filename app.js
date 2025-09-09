@@ -1,8 +1,9 @@
-const express = require('express');
-const connectDB = require('./database/db.js');
+const express = require("express");
+const connectDB = require("./database/db.js");
+const shipmentroute = require("./routes/shipment-route.js");
+const flightroute = require("./routes/flight-route.js");
 
-
-require('dotenv').config();
+require("dotenv").config();
 
 const app = express();
 
@@ -13,7 +14,8 @@ connectDB();
 app.use(express.json());
 
 // Routes
-
+app.use("/shipments", shipmentroute);
+app.use("/flights", flightroute);
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
