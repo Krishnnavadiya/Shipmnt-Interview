@@ -1,0 +1,22 @@
+{
+  "name": "shipment-tracking",
+  "version": "1.0.0",
+  "description": "Shipment tracking system with dynamic routing",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["shipment", "tracking", "logistics"],
+  "author": "Developer",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "express": "^4.18.2",
+    "mongoose": "^7.0.3"
+  },
+  "devDependencies": {
+    "nodemon": "^2.0.22"
+  }
+}
